@@ -270,3 +270,12 @@ def ledger_raw_command(params: LedgerRawCommand) -> str:
 def get_ledger_file() -> str:
     """Return the path to the current ledger file."""
     return LEDGER_FILE or ""
+
+
+def main():
+    """Main entry point for the MCP server."""
+    mcp.run()
+
+
+if __name__ == "__main__":
+    main()
